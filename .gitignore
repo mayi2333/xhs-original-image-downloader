@@ -1,0 +1,39 @@
+# ---- 打包产物（不入库；需要 exe 请自行运行 build.bat） ----
+build/
+dist/
+*.spec
+*.exe.bak
+
+# ---- Python 运行/测试残留 ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.log
+
+# ---- 临时/备份/半成品文件 ----
+*.old
+*.bak
+*.part
+*.tmp
+_harness.html
+_harness_profile/
+userdata/
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ---- 操作系统残留 ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# 说明：
+#   以下内容必须入库，请勿添加忽略规则：
+#   *.py / ui/ / tests/ / tools/ / assets/app.ico / assets/app.png / docs/ / README.md / LICENSE / requirements.txt

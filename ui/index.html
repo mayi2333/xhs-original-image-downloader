@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小红书原图下载器</title>
+  <link rel="icon" type="image/png" href="../assets/app.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="toolbar">
+      <input id="urlInput" class="input" type="text" autocomplete="off" spellcheck="false"
+             placeholder="粘贴小红书笔记链接或分享文案，回车即可解析">
+      <button id="parseBtn" class="btn btn-primary" type="button">解析</button>
+      <button id="loginBtn" class="btn" type="button">登录</button>
+    </header>
+
+    <div id="status" class="status">粘贴链接后点「解析」</div>
+
+    <main id="grid" class="grid">
+      <div id="empty" class="empty">
+        <div class="empty-title">还没有图片</div>
+        <div class="empty-sub">粘贴小红书笔记链接，点「解析」开始</div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-row">
+        <button id="selectAllBtn" class="btn btn-sm" type="button" disabled>全选</button>
+        <button id="selectNoneBtn" class="btn btn-sm" type="button" disabled>取消全选</button>
+        <span class="spacer"></span>
+        <span id="counter" class="counter">已选 0 / 0</span>
+        <button id="downloadBtn" class="btn btn-primary" type="button" disabled>下载原图</button>
+      </div>
+      <div class="progress-row">
+        <div class="progress"><div id="progressBar" class="progress-bar"></div></div>
+        <span id="progressText" class="progress-text">—</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <div id="modalMask" class="modal-mask hidden">
+    <div class="modal">
+      <h3 id="modalTitle" class="modal-title">下载完成</h3>
+      <p id="modalBody" class="modal-body"></p>
+      <ul id="modalList" class="modal-list"></ul>
+      <div class="modal-actions">
+        <button id="modalOk" class="btn btn-primary" type="button">知道了</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
